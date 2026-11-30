@@ -1,5 +1,3 @@
-# OmniMirror-Pro
-All-in-one local screen mirroring suite: cast 1 or 2 Android phones (fullscreen + audio) to Android Smart TV, mirror &amp; control your Windows PC from your phone via touch cursor &amp; virtual keyboard, and run low-latency gaming Phone-to-PC mirroring.
 # OmniMirror Pro & TurboMirror PC
 
 An all-in-one, local-network screen mirroring and remote control suite connecting **Android Phones**, **Android Smart TVs**, and **Windows PCs** over Wi-Fi, USB, or Windows Mobile Hotspot—with zero cloud servers or third-party accounts required.
